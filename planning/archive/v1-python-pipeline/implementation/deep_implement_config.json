@@ -1,0 +1,26 @@
+{
+  "plugin_root": "/Users/aitestbed/.claude/plugins/cache/piercelamb-plugins/deep-implement/0.2.1",
+  "sections_dir": "/Users/aitestbed/projects/bookmarks/planning/sections",
+  "target_dir": "/Users/aitestbed/projects/bookmarks",
+  "state_dir": "/Users/aitestbed/projects/bookmarks/planning/implementation",
+  "git_root": "/Users/aitestbed/projects/bookmarks",
+  "commit_style": "simple",
+  "test_command": "uv run pytest",
+  "sections": [
+    "section-01-scaffold",
+    "section-02-ft-client",
+    "section-03-pipeline-stages",
+    "section-04-synthesis-and-cli",
+    "section-05-integration"
+  ],
+  "sections_state": {},
+  "pre_commit": {
+    "present": false,
+    "type": "none",
+    "config_file": null,
+    "native_hook": null,
+    "may_modify_files": false,
+    "detected_formatters": []
+  },
+  "created_at": "2026-04-21T18:40:51.007676+00:00"
+}
